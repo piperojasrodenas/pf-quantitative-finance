@@ -4,6 +4,7 @@ python3 -m venv .venv
 
 #activar ambiente virtual
 source .venv/bin/activate
+cd .venv/Scripts
 
 #el comando de crear se usa 1 vez, el de activar se hace siempre que queramos activar
 
@@ -29,6 +30,12 @@ git commit -m "backup"
 # Cargar cambios al repositorio
 git push origin main
 
+#limpiar
+cls
+
+#perfiles: "cmd", no powershell
+
+#guardar progreso = ctrl + s
 
 
 
