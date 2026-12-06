@@ -4,7 +4,11 @@ python3 -m venv .venv
 
 #activar ambiente virtual
 source .venv/bin/activate
+#para cmd
+cd. venv
 cd .venv/Scripts
+#"activate"
+##despues ponermos "cd .." dos veces hasta qu aparezca solo "finance"
 
 #el comando de crear se usa 1 vez, el de activar se hace siempre que queramos activar
 
